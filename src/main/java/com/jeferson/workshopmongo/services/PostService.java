@@ -30,8 +30,8 @@ public class PostService {
 		return result.orElseThrow(() -> new ResourceNotFoundException("Objeto não encontrado"));
 	}
 	
-	public List<PostDTO> findByTitle(String text) {
-		List<Post> list = postRepository.findByTitleContainingIgnoreCase(text);
+	public List<PostDTO> findByTitle(String text) {// aqui chama qlqr metodo do PostRepository
+		List<Post> list = postRepository.searchTitle(text);
 		return list.stream().map(x -> new PostDTO(x)).collect(Collectors.toList());
 	}
 }
