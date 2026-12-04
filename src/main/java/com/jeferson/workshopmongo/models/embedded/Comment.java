@@ -4,25 +4,25 @@ import java.time.Instant;
 
 public class Comment {
 
-	private String title;
+	private String text;
 	private Instant moment;
 	private Author author;
 	
 	public Comment() {}
 
-	public Comment(String title, Instant moment, Author author) {
+	public Comment(String text, Instant moment, Author author) {
 
-		this.title = title;
+		this.text = text;
 		this.moment = moment;
 		this.author = author;
 	}
 
 	public String getTitle() {
-		return title;
+		return text;
 	}
 
-	public void setTitle(String title) {
-		this.title = title;
+	public void setTitle(String text) {
+		this.text = text;
 	}
 
 	public Instant getMoment() {
